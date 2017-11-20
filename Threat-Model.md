@@ -27,10 +27,18 @@ If you can't trust your local network admin, probably not a good idea. They have
 * ...
 
 ## Internet Service Providers
+TODO
+
 ## Local Law Enforcement (LEOs)
+
+TODO
 ## Federal agencies
 ## Nation-state level intelligence agencies, cyber command of nation-state militaries, "APTs"
 
 * can obtain full cyphertext of all network traffic, via direct methods or the various agreements that various security agencies have to access each others resources.
 * can poison BGP routes
-* can inject/poison any unencrypted/unauthenticated network traffic such as HTTP 
+* can inject/poison any unencrypted/unauthenticated network traffic such as HTTP
+
+## Nefarious/infected open source projects
+
+Hushlist depends on an immense amount of free and open source software being compiled correctly. Reproducible/deterministic builds allow people to verify that exactly the same code is being compiled by various independent sources, providing evidence that there are not hidden backdoors. If one open source project that Hushlist depended on injected malware into, for instance, a Perl CPAN module and actually released that malware to CPAN, our users would download that code from CPAN and execute it locally. Even more likely is that a "good citizen" open source project has some kind of bug/CVE/malware planted in it by an innocuous-looking patch that fixes something else. Hushlist tries very hard to verify the dependencies it downloads are trusted.
