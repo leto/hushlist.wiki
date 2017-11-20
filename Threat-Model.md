@@ -4,6 +4,20 @@ Hushlist is a tool for privately communicating in spite of a hostile network, in
 
 # Assets
 
+## Financial assets
+
+* private key of a single taddr/zaddr
+* wallet.dat - entire wallet, with entire balance and keys of all taddrs/zaddrs and transaction history
+* seed phrase
+
+## Metadata assets
+
+* knowledge that zaddr Z has X ZEC in it
+* knowledge that zaddr Z1 sent zaddr Z2 X ZEC in a (z,z) transaction
+* knowledge that taddr T  sent zaddr Z  X ZEC in a (t,z) transaction
+* knowledge that zaddr Z had X ZEC in it just before a (z,t) transaction
+* the list of taddrs/zaddrs under control by Hushlist
+
 # Classes of Threat Actors
 
 ## Users on same computer
