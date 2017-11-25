@@ -16,7 +16,7 @@ Hushlist is a tool for privately communicating in spite of a hostile network, in
 * knowledge that zaddr Z1 sent zaddr Z2 X coinz in a (z,z) transaction
 * knowledge that taddr T  sent zaddr Z  X coinz in a (t,z) transaction
 * knowledge that zaddr Z had X coinz in it just before a (z,t) transaction
-* the list of taddrs/zaddrs under control by Hushlist
+* the list of taddrs/zaddrs under control by Hushlist on a certain machine
 * IP addresses known to have been source/target of a zaddr transaction
 
 # Classes of Threat Actors
