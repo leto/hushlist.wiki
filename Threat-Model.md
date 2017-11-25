@@ -1,6 +1,6 @@
 # Introduction
 
-Hushlist is a tool for privately communicating in spite of a hostile network, in a censorship-resistant and metadata-minimizing way using multiple privacy coin blockchains. For the various different kinds of users of Hush to know when they can and cannot safely use this tool, it is necessary to precisely describe the threat model in which Hushlist operates. This document lists Hushlist user assets at issue, and identifies threat sources that might compromise the user’s privacy by emanating various types of metadata, or even having cryptocoins currency stolen from them. The focus of this document is the analysis of *metadata*, so "data exfiltration" and "data correlation" are some of the main topics.
+Hushlist is a tool for privately communicating in spite of a hostile network, in a censorship-resistant and metadata-minimizing way using multiple privacy coin blockchains. For the various different kinds of users of Hushlist to know when they can and cannot safely use this tool, it is necessary to precisely describe the threat model in which Hushlist operates. This document lists Hushlist user assets at issue, and identifies threat sources that might compromise the user’s privacy by emanating various types of metadata, or even having cryptocoins currency stolen from them. The focus of this document is the analysis of *metadata*, so "data exfiltration" and "data correlation" are some of the main topics.
 
 # Assets
 
