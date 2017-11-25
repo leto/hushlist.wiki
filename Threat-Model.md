@@ -73,16 +73,18 @@ the data, so you can assume that they always can as a worst case.
 ## Nation-state level intelligence agencies, cyber command of nation-state militaries, "APTs"
 
 Hushlist should not be considered to provide protection from these actors, unless it is used as one small part of a large
-operational security procedure. The goal is to not have these people on your 6, but sometimes that cannot be helped.
+operational security procedure. The goal is to not have these people on your 6, but sometimes that cannot be helped. TLDR: Don't assume you can hide from these people.
 
-These actors have the power to massively disrupt blockchains, although that power lessons each day as newer protocols
-for censorship-resistance are being added to Bitcoin core as well as many privacy coins.
+These actors have the power to massively disrupt blockchains and the Internet itself, although that power lessons each day as newer protocols for censorship-resistance are being added to Bitcoin core as well as many privacy coins.
 
 Powers:
 * can obtain full cyphertext of all network traffic, via direct methods or the various agreements that various security agencies have to access each others resources.
 * can poison BGP routes
 * can inject/poison any unencrypted/unauthenticated network traffic such as HTTP
 * have access to large piles of 0-days
+* send drones to your physical location
+
+
 
 ## Nefarious/infected open source projects
 
