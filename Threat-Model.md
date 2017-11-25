@@ -81,7 +81,7 @@ Powers:
 * can obtain full cyphertext of all network traffic, via direct methods or the various agreements that various security agencies have to access each others resources.
 * can poison BGP routes
 * can inject/poison any unencrypted/unauthenticated network traffic such as HTTP
-* have backdoor access to Internet infrastructure
+* have backdoor access to Internet infrastructure such as routers, switches, fiber lines
 * have access to large piles of 0-days
 * send drones to your physical location
 
