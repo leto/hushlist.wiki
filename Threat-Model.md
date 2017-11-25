@@ -51,7 +51,7 @@ We can assume that many worldwide ISPs are Threat Actors, and can be rented out 
 * Modify cleartext packets, i.e. Inject malware JS snippets into HTTP packets
 * ....
 
-## Local Law Enforcement (LEOs) or Bad Actors at LEOs
+## Law Enforcement Organizations (LEOs) or Bad Actors at LEOs
 
 This is a unique category because LEOs must follow many laws that ISPs/etc do not have to, but also can/must usually outsource things to other organizations that make software to analyze all the data.
 
