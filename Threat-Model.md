@@ -59,6 +59,8 @@ Usually they do not have any power to change data on the wire, but can use burea
 
 Hushlist provides LEOs with almost nothing to work with, since there is no centralized entity or company to ask for data. This is an emergent feature of the application which is built on Zero Knowledge atoms.
 
+LEOs also work closely with people at the next level, which is evident from the headline "Former U.S. Secret Service Agent Shaun Bridges Admits to Stealing 1600 Bitcoins Seized by the Federal Authorities" from https://news.bitcoin.com/rogue-silk-road-agent-admits-to-stealing-bitcoins-seized-by-u-s-marshals/ . Multiple federal agencies and LEOs had bad actors that did not understand blockchain security!!! Who could have imagined.
+
 ## Federal agencies
 
 These nice folks keep us all safe and like to read your encrypted packets, if they can.
@@ -66,6 +68,7 @@ These nice folks keep us all safe and like to read your encrypted packets, if th
 Hushlist needs some kind of layer such as Tor/i2p to provide full protection from these nice people, since they can
 correlate your TCP/IP traffic by asking the nice people at the next level for their data. Sometimes they *do* get
 the data, so you can assume that they always can as a worst case.
+
 
 ## Nation-state level intelligence agencies, cyber command of nation-state militaries, "APTs"
 
