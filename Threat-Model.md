@@ -89,7 +89,7 @@ Powers:
 
 ## Nefarious/infected open source projects
 
-This is the most dangerous Threat Actor and the most likely place for Hushlist to be compromised!
+This is the most dangerous "technical" Threat Actor and the most likely place for Hushlist to be compromised!
 
 Powers:
 * Upload backdoored open source software that is trusted
