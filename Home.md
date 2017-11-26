@@ -1,1 +1,3 @@
-Welcome to the hushlist wiki!
+Welcome to the Hushlist wiki 🚀🚀🚀!
+
+ 
