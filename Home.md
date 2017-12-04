@@ -11,9 +11,9 @@ Messages are encoded within the protocol that Hush uses (Zcash). This allows sev
 * Keys are tied to a specific send/receive address. Addresses are like email, you can create as many of them as you like as often as you like.
 
 ## Use-case examples
-* Bob is a whistleblower but is on the fence about what and when to give information. Bob creates a “dead-man-trigger” which sends his private key to a confidant if he doesn’t check in at a specific time. Once the confidant receives that key they can then read the information.
+* Bob is a whistleblower but is on the fence about what and when to give information. Bob creates a “dead-man-trigger” which sends his private key to a confidant if he doesn’t check in at a specific time. Once the confidant receives that key they can then read the information. Bob can also publish 
 
-* Alice has an agreement with Bob but Bob has not fulfilled his end. Alice now needs to take Bob to court but Bob is denying he knew about the agreement at a key time. Luckily for Alice, the conversation they had on the blockchain is proof he did. 
+* Alice has an agreement with Bob but Bob has not fulfilled his end. Alice now wants to publicly prove this since Bob is denying he knew about the agreement at a key time. Luckily for Alice, the conversation they had on the blockchain is proof he did. 
 
 ## A few technical details. 
 * Hushlist is currently a command-line program (v1) utilizing the form field of the Zcash protocol (512 bytes). v2 will allow segmentation.
