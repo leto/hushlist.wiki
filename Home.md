@@ -1,7 +1,9 @@
 # Welcome to the Hushlist wiki 🚀🚀🚀!
 
 ## About
-Hushlist is a program which allows communication using the cryptocurrency Hush (which you can also use on the testnet TUSH). You can send messages to around 50 people simultaneously, allowing for mailing-list style messaging. (With the exception that 'reply-all' doesn't exist because addresses can be anonymized.) 
+
+Hushlist is a program which allows communication using the cryptocurrency Hush. You can send messages to around 50 people simultaneously, allowing for mailing-list style messaging. 
+
 Hush is a fork of Zcash (which is a fork of Bitcoin), which allows transactions involving shielded addresses in addition to normal transparent Bitcoin addresses. This allows transactions without disclosing sender, receiver, message (or even that a message existed), or financial transaction amount.
 Because Hush is a fork of Zcash, any fork of Zcash (including Zcash itself) can use Hushlist. 
 
