@@ -1,4 +1,4 @@
-The BarterDEX and why it's important to you
+# The BarterDEX and why it's important to you
 
 ### What is it?
 
