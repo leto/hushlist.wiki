@@ -1,4 +1,4 @@
-### # What is it?
+### What is it?
 
 BarterDEX is a cryptocurrency exchange developed by [Komodo](https://www.komodoplatform.com/en) ([white paper](https://www.komodoplatform.com/en/technology/whitepapers/BarterDEX-Whitepaper-v0.4.pdf)) that allows you to exchange one cryptocurrency for another - just as you would exchange paper money in a currency exchange in an airport - using a technology called Atomic Swapping. This allows buyers and sellers to perform exchanges directly (P2P) rather than through a 3rd party. In the most simple terms it acts as a sort of escrow.
 
