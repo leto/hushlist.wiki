@@ -3,3 +3,22 @@ BarterDEX is a cryptocurrency exchange that allows you to change one cryptocurre
 
 Example: Bob wants to sell Alice 1 KMD for one of Alice’s BTC. Bob and Alice are strangers. Using BarterDEX Bob can send his KMD and as long as Alice sends her BTC within the alloted timeframe the exchange is complete. If Alice fails to uphold her end of the agreement, Bob’s BTC is returned to him.
 
+Developed by Komodo. 
+White Paper: https://www.komodoplatform.com/en/technology/whitepapers/BarterDEX-Whitepaper-v0.4.pdf
+
+How do I get it?
+
+How do I use it?
+
+
+What other exchanges exist?
+
+Atomic swapping
+
+Use cases
+
+How fast is it?
+
+What currencies are supported now and in the future?
+
+What kinds of fees apply?
