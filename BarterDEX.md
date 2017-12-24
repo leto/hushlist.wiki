@@ -9,12 +9,15 @@ Example: Bob wants to sell Alice some HUSH for some of Alice’s BTC. Bob and Al
 
 ### How do I get it?
 
-How do I use it?
+### How do I use it?
+
+### How fast is it?
+
+### What currencies are supported now and in the future?
+
+### What kinds of fees apply?
 
 What other exchanges exist?
 
-How fast is it?
 
-What currencies are supported now and in the future?
 
-What kinds of fees apply?
