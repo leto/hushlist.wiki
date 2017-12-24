@@ -13,7 +13,8 @@ Example: Bob wants to sell Alice some HUSH for some of Alice’s BTC. Bob and Al
 
 ### How fast is it?
 
-### What currencies are supported now and in the future?
+### What currencies are supported?
+BTC, LTC, KMD, 
 
 ### What kinds of fees apply?
 
