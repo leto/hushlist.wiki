@@ -6,7 +6,7 @@ Hushlist is a program which allows communicating via the cryptocurrency Hush. Yo
 
 Hush is a fork of Zcash (which is a fork of Bitcoin), which allows transactions involving shielded addresses in addition to normal transparent Bitcoin addresses. This allows transactions without disclosing sender, receiver, message (or even that a message existed), or financial transaction amount.
 
-Hushlist will initially support Hush and Zcash mainnet and testnet. Komodo will also be supported, it's not clear yet which versions will be supported.
+Hushlist supports Hush and Zcash (mainnet and testnet). Komodo will be supported in the future, although it's not clear yet which versions.
 
 Messages are encoded within the protocol that Hush uses (Zcash). This allows several important things to happen. 
 * The type of traffic is obscured. A man-in-the-middle attack cannot tell if a transaction is a financial transaction, a conversation, or both.
@@ -16,7 +16,7 @@ Messages are encoded within the protocol that Hush uses (Zcash). This allows sev
 ## Use-case examples
 * Bob is a whistleblower but is on the fence about what and when to give information. Bob creates a “dead-man-trigger” which sends his private key to a confidant if he doesn’t check in at a specific time. Once the confidant receives that key they can then read the information.
 
-* Alice is an investigative journalist in a war zone and does not believe any of her writing/research/laptops/harddrives will make it back over the border with her, because it will be stolen, destroyed or she worries that her data will fall into the wrong hands. So she sends herself a series of Hushlist messages, and then retrieves them once she is in a safe place again.
+* Alice is an investigative journalist in a war zone worries her writing/research/laptops/hard drives will not make it back over the border with her because they will be stolen, destroyed, or fall into the wrong hands. So she sends herself a series of Hushlist messages, and then retrieves them once she is in a safe place again.
 
 * Alice has an agreement with Bob but Bob has not fulfilled his end. Alice now wants to publicly prove this since Bob is denying he knew about the agreement at a key time. Luckily for Alice, the conversation they had on the blockchain is proof he did. 
 
